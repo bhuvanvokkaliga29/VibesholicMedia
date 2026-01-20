@@ -1,0 +1,269 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 220 20% 6%;
+    --foreground: 0 0% 98%;
+
+    --card: 220 18% 10%;
+    --card-foreground: 0 0% 98%;
+
+    --popover: 220 18% 10%;
+    --popover-foreground: 0 0% 98%;
+
+    --primary: 217 91% 60%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 220 15% 15%;
+    --secondary-foreground: 0 0% 98%;
+
+    --muted: 220 15% 20%;
+    --muted-foreground: 0 0% 65%;
+
+    --accent: 217 91% 60%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 220 15% 20%;
+    --input: 220 15% 20%;
+    --ring: 217 91% 60%;
+
+    --radius: 0.75rem;
+
+    /* Custom blue tokens */
+    --blue: 217 91% 60%;
+    --blue-glow: 217 100% 70%;
+    --glass: 0 0% 100% / 0.05;
+    --glass-border: 0 0% 100% / 0.1;
+    --gradient-blue: linear-gradient(135deg, hsl(217 91% 60%), hsl(230 100% 70%));
+    --gradient-dark: linear-gradient(180deg, hsl(220 20% 6%), hsl(220 18% 10%));
+    --shadow-glow: 0 0 60px hsl(217 91% 60% / 0.15);
+    --shadow-card: 0 25px 50px -12px hsl(0 0% 0% / 0.5);
+  }
+
+  .dark {
+    --background: 220 20% 6%;
+    --foreground: 0 0% 98%;
+    --card: 220 18% 10%;
+    --card-foreground: 0 0% 98%;
+    --popover: 220 18% 10%;
+    --popover-foreground: 0 0% 98%;
+    --primary: 217 91% 60%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 220 15% 15%;
+    --secondary-foreground: 0 0% 98%;
+    --muted: 220 15% 20%;
+    --muted-foreground: 0 0% 65%;
+    --accent: 217 91% 60%;
+    --accent-foreground: 0 0% 100%;
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 210 40% 98%;
+    --border: 220 15% 20%;
+    --input: 220 15% 20%;
+    --ring: 217 91% 60%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    overflow-x: hidden;
+  }
+
+  body {
+    @apply bg-background text-foreground font-sans antialiased;
+    font-family: 'Urbanist', sans-serif;
+    overflow-x: hidden;
+    min-height: 100vh;
+    width: 100%;
+    -webkit-text-size-adjust: 100%;
+    -ms-text-size-adjust: 100%;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Urbanist', sans-serif;
+  }
+}
+
+@layer components {
+  .glass-card {
+    @apply bg-card/50 backdrop-blur-xl border border-white/10 rounded-2xl;
+    box-shadow: var(--shadow-card);
+  }
+
+  .glow-text {
+    text-shadow: 0 0 40px hsl(var(--blue) / 0.5);
+  }
+
+  .blue-gradient-text {
+    background: var(--gradient-blue);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+
+  .btn-primary {
+    @apply bg-primary text-primary-foreground px-8 py-4 rounded-full font-semibold transition-all duration-300;
+    box-shadow: 0 0 30px hsl(var(--blue) / 0.3);
+  }
+
+  .btn-primary:hover {
+    box-shadow: 0 0 50px hsl(var(--blue) / 0.5);
+    transform: translateY(-2px);
+  }
+
+  .btn-ghost {
+    @apply border border-white/20 text-foreground px-8 py-4 rounded-full font-semibold transition-all duration-300 hover:bg-white/5 hover:border-white/40;
+  }
+
+  .filter-btn {
+    @apply px-6 py-3 rounded-full text-sm font-medium transition-all duration-300 border border-transparent;
+  }
+
+  .filter-btn-active {
+    @apply bg-primary text-primary-foreground;
+    box-shadow: 0 0 20px hsl(var(--blue) / 0.3);
+  }
+
+  .filter-btn-inactive {
+    @apply text-muted-foreground hover:text-foreground hover:bg-white/5 border-white/10;
+  }
+
+  .service-card {
+    @apply glass-card p-8 transition-all duration-500 hover:border-primary/30 cursor-pointer;
+  }
+
+  .service-card:hover {
+    box-shadow: var(--shadow-glow);
+    transform: translateY(-8px);
+  }
+
+  .work-card {
+    @apply relative overflow-hidden rounded-2xl cursor-pointer;
+  }
+
+  .work-card::before {
+    content: '';
+    @apply absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent opacity-60 transition-opacity duration-300 z-10;
+  }
+
+  .work-card:hover::before {
+    @apply opacity-90;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}
+
+/* Water Background Animation Styles */
+.water-blob {
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(80px);
+  opacity: 0.4;
+  mix-blend-mode: screen;
+}
+
+.water-blob-1 {
+  width: 500px;
+  height: 500px;
+  top: 10%;
+  left: -10%;
+  background: radial-gradient(circle, hsl(217 91% 60% / 0.4), hsl(230 100% 70% / 0.2), transparent);
+}
+
+.water-blob-2 {
+  width: 400px;
+  height: 400px;
+  top: 50%;
+  right: -5%;
+  background: radial-gradient(circle, hsl(200 100% 60% / 0.3), hsl(217 91% 60% / 0.15), transparent);
+}
+
+.water-blob-3 {
+  width: 350px;
+  height: 350px;
+  bottom: 20%;
+  left: 20%;
+  background: radial-gradient(circle, hsl(230 100% 70% / 0.25), hsl(217 91% 60% / 0.1), transparent);
+}
+
+.water-blob-4 {
+  width: 450px;
+  height: 450px;
+  top: 30%;
+  left: 50%;
+  background: radial-gradient(circle, hsl(190 100% 50% / 0.2), hsl(217 91% 60% / 0.1), transparent);
+}
+
+.water-particle {
+  position: absolute;
+  background: hsl(217 91% 70% / 0.6);
+  border-radius: 50%;
+  filter: blur(1px);
+  box-shadow: 0 0 10px hsl(217 91% 60% / 0.5);
+}
+
+.wave-lines {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 40%;
+  opacity: 0.1;
+}
+
+.wave-path {
+  fill: none;
+  stroke: hsl(217 91% 60%);
+  stroke-width: 2;
+}
+
+.wave-path-1 {
+  opacity: 0.6;
+}
+
+.wave-path-2 {
+  opacity: 0.3;
+}
+
+/* Shimmer effect for extra water feel */
+@keyframes shimmer {
+  0%, 100% {
+    opacity: 0.3;
+  }
+  50% {
+    opacity: 0.6;
+  }
+}
+
+.water-shimmer {
+  animation: shimmer 4s ease-in-out infinite;
+}
+/* DESTROY ANY LOVABLE MARK FROM PLANET */
+svg[aria-label*="Lovable"],
+svg[data-testid*="lovable"],
+img[src*="lovable"],
+a[href*="lovable"],
+[class*="lovable"],
+[id*="lovable"],
+div:has(svg path[d*="Lovable"]),
+div:has(img[src*="lovable"]) {
+  display: none !important;
+  visibility: hidden !important;
+  opacity: 0 !important;
+  width: 0 !important;
+  height: 0 !important;
+}
+

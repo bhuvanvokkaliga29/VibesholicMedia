@@ -12,67 +12,70 @@ const iconMap: Record<string, React.ElementType> = {
 
 export function ServicesSection() {
   return (
-    <section id="services" className="py-32 relative bg-gradient-to-b from-background via-card/30 to-background">
-      {/* Background Elements */}
-      <div className="absolute top-1/2 left-0 w-96 h-96 bg-primary/5 blur-[150px] rounded-full" />
-      <div className="absolute bottom-0 right-0 w-80 h-80 bg-primary/5 blur-[120px] rounded-full" />
+    <section id="services" className="relative overflow-hidden bg-black py-24 md:py-28">
+      <div className="absolute inset-0 bg-[radial-gradient(circle_at_left_top,rgba(255,140,0,0.15),transparent_40%),radial-gradient(circle_at_right_bottom,rgba(255,140,0,0.1),transparent_50%)]" />
+      <div className="absolute left-0 top-20 h-72 w-72 rounded-full bg-orange-500/20 blur-[150px]" />
+      <div className="absolute bottom-0 right-0 h-72 w-72 rounded-full bg-orange-500/15 blur-[150px]" />
 
-      <div className="container mx-auto px-6 relative z-10">
-        {/* Section Header */}
+      <div className="container relative z-10 mx-auto px-5 sm:px-6">
         <motion.div
-          initial={{ opacity: 0, y: 30 }}
+          initial={{ opacity: 0, y: 24 }}
           whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true }}
-          className="text-center mb-20"
+          viewport={{ once: true, amount: 0.3 }}
+          className="mx-auto mb-14 max-w-3xl text-center"
         >
-          <h2 className="font-display text-4xl md:text-6xl font-bold mb-4">
-            Our <span className="blue-gradient-text">Services</span>
+          <p className="mb-3 text-xs font-bold uppercase tracking-[0.32em] text-orange-500">
+            Services
+          </p>
+          <h2 className="text-2xl font-bold tracking-tight text-white sm:text-3xl md:text-4xl">
+            Production and content support tailored for modern brands
           </h2>
-          <p className="text-muted-foreground text-lg max-w-2xl mx-auto">
-            Comprehensive creative solutions to elevate your brand's visual presence
+          <p className="mx-auto mt-4 max-w-2xl text-xs leading-6 text-gray-300 sm:text-sm">
+            From shoot planning to delivery, Vibesholic Media helps shape consistent visual
+            output across video, photography, reels, events, and social media.
           </p>
         </motion.div>
 
-        {/* Services Grid */}
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+        <div className="grid grid-cols-1 gap-6 md:grid-cols-2 xl:grid-cols-3">
           {services.map((service, index) => {
             const Icon = iconMap[service.icon] || Video;
-            
+
             return (
               <motion.div
                 key={service.title}
-                initial={{ opacity: 0, y: 30 }}
+                initial={{ opacity: 0, y: 24 }}
                 whileInView={{ opacity: 1, y: 0 }}
-                viewport={{ once: true }}
-                transition={{ delay: index * 0.1 }}
-                className="service-card"
+                viewport={{ once: true, amount: 0.25 }}
+                transition={{ delay: index * 0.08 }}
+                className="group relative overflow-hidden rounded-2xl border border-orange-500/30 bg-black/60 p-6 backdrop-blur-sm transition-all duration-300 hover:-translate-y-1 hover:border-orange-500/60 hover:bg-black/80 hover:shadow-[0_10px_40px_rgba(255,140,0,0.15)] sm:p-7"
               >
-                {/* Icon */}
-                <div className="w-14 h-14 rounded-2xl bg-primary/10 flex items-center justify-center mb-6 group-hover:bg-primary/20 transition-colors">
-                  <Icon className="text-primary" size={24} />
+                <div className="absolute right-0 top-0 h-28 w-28 rounded-full bg-orange-500/10 blur-3xl transition-opacity duration-300 group-hover:opacity-100" />
+
+                <div className="relative z-10 flex items-start justify-between gap-4">
+                  <div className="flex h-12 w-12 items-center justify-center rounded-xl border border-orange-500/40 bg-orange-500/15 text-orange-400">
+                    <Icon size={22} />
+                  </div>
+                  <ArrowUpRight size={18} className="mt-1 text-white/35 transition-all duration-300 group-hover:text-orange-400" />
                 </div>
 
-                {/* Title */}
-                <h3 className="font-display text-2xl font-bold mb-3 flex items-center gap-2">
-                  {service.title}
-                  <ArrowUpRight 
-                    size={20} 
-                    className="text-muted-foreground opacity-0 group-hover:opacity-100 transition-opacity" 
-                  />
-                </h3>
+                <div className="relative z-10 mt-6">
+                  <h3 className="text-lg font-bold text-white">{service.title}</h3>
+                  <p className="mt-3 text-xs leading-6 text-gray-300">{service.description}</p>
+                </div>
 
-                {/* Description */}
-                <p className="text-muted-foreground mb-6">{service.description}</p>
-
-                {/* Features */}
-                <ul className="space-y-2">
-                  {service.features.map((feature) => (
-                    <li key={feature} className="flex items-center gap-2 text-sm">
-                      <span className="w-1.5 h-1.5 rounded-full bg-primary" />
-                      <span className="text-muted-foreground">{feature}</span>
-                    </li>
-                  ))}
-                </ul>
+                <div className="relative z-10 mt-6 border-t border-orange-500/20 pt-5">
+                  <p className="mb-3 text-[11px] font-bold uppercase tracking-[0.24em] text-orange-500/70">
+                    Includes
+                  </p>
+                  <ul className="space-y-2.5">
+                    {service.features.map((feature) => (
+                      <li key={feature} className="flex items-center gap-3 text-sm text-gray-300">
+                        <span className="h-1.5 w-1.5 rounded-full bg-orange-500" />
+                        <span>{feature}</span>
+                      </li>
+                    ))}
+                  </ul>
+                </div>
               </motion.div>
             );
           })}

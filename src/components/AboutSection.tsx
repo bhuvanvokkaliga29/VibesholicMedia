@@ -3,12 +3,12 @@ import { processSteps } from '@/data/portfolio';
 
 export function AboutSection() {
   return (
-    <section id="about" className="py-32 relative overflow-hidden">
+    <section id="about" className="relative overflow-hidden bg-black py-32">
       {/* Background Gradient */}
-      <div className="absolute inset-0 bg-gradient-to-b from-background via-card/20 to-background" />
+      <div className="absolute inset-0 bg-[radial-gradient(circle_at_center_top,rgba(255,140,0,0.15),transparent_50%)]" />
       
       {/* Decorative Line */}
-      <div className="absolute top-1/2 left-0 right-0 h-px bg-gradient-to-r from-transparent via-border to-transparent" />
+      <div className="absolute top-1/2 left-0 right-0 h-px bg-gradient-to-r from-transparent via-orange-500/30 to-transparent" />
 
       <div className="container mx-auto px-6 relative z-10">
         {/* Section Header */}
@@ -18,8 +18,8 @@ export function AboutSection() {
           viewport={{ once: true }}
           className="text-center mb-20"
         >
-          <h2 className="font-display text-4xl md:text-6xl font-bold mb-4">
-            About <span className="blue-gradient-text">Us</span>
+          <h2 className="font-display text-3xl md:text-4xl font-bold mb-4 text-white">
+            About <span className="text-orange-500">Us</span>
           </h2>
         </motion.div>
 
@@ -32,16 +32,16 @@ export function AboutSection() {
             viewport={{ once: true }}
             className="space-y-6"
           >
-            <h3 className="font-display text-3xl md:text-4xl font-bold leading-tight">
-              We are <span className="blue-gradient-text">Vibesholic Media</span> — 
+            <h3 className="font-display text-2xl md:text-3xl font-bold leading-tight text-white">
+              We are <span className="text-orange-500">Vibesholic Media</span> — 
               where creativity meets strategy
             </h3>
-            <p className="text-muted-foreground text-lg leading-relaxed">
+            <p className="text-gray-300 text-lg leading-relaxed">
               We're a creative production studio specializing in crafting visual narratives 
               that resonate with audiences. From cinematic brand films to scroll-stopping 
               social content, we bring your vision to life with precision and passion.
             </p>
-            <p className="text-muted-foreground text-lg leading-relaxed">
+            <p className="text-gray-300 text-lg leading-relaxed">
               Our team combines artistic vision with strategic thinking to deliver content 
               that not only looks stunning but drives real results for your brand.
             </p>
@@ -55,11 +55,11 @@ export function AboutSection() {
             viewport={{ once: true }}
             className="relative"
           >
-            <div className="glass-card p-8 relative overflow-hidden">
+            <div className="rounded-2xl p-8 relative overflow-hidden border border-orange-500/30 bg-black/60 backdrop-blur-sm">
               {/* Decorative Background */}
-              <div className="absolute top-0 right-0 w-64 h-64 bg-primary/10 blur-[100px] rounded-full" />
+              <div className="absolute top-0 right-0 w-64 h-64 bg-orange-500/10 blur-[100px] rounded-full" />
               
-              <h4 className="font-display text-2xl font-bold mb-8 relative z-10">What We Manage</h4>
+              <h4 className="font-display text-lg font-bold mb-8 relative z-10 text-white">What We Manage</h4>
               
               <ul className="space-y-4 relative z-10">
                 {[
@@ -78,8 +78,8 @@ export function AboutSection() {
                     transition={{ delay: index * 0.1 }}
                     className="flex items-center gap-3"
                   >
-                    <span className="w-2 h-2 rounded-full bg-primary flex-shrink-0" />
-                    <span className="text-muted-foreground">{item}</span>
+                    <span className="w-2 h-2 rounded-full bg-orange-500 flex-shrink-0" />
+                    <span className="text-gray-300">{item}</span>
                   </motion.li>
                 ))}
               </ul>
@@ -94,10 +94,10 @@ export function AboutSection() {
           viewport={{ once: true }}
           className="text-center mb-12"
         >
-          <h3 className="font-display text-3xl md:text-4xl font-bold mb-4">
-            Our <span className="blue-gradient-text">Process</span>
+          <h3 className="font-display text-2xl md:text-3xl font-bold mb-4 text-white">
+            Our <span className="text-orange-500">Process</span>
           </h3>
-          <p className="text-muted-foreground max-w-xl mx-auto">
+          <p className="text-gray-300 max-w-xl mx-auto">
             A proven approach that delivers results every time
           </p>
         </motion.div>
@@ -111,21 +111,21 @@ export function AboutSection() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ delay: index * 0.1 }}
-              className="glass-card p-6 text-center relative group"
+              className="rounded-2xl p-6 text-center relative group border border-orange-500/30 bg-black/60 backdrop-blur-sm hover:border-orange-500/60 transition-all"
             >
               {/* Step Number */}
-              <div className="w-12 h-12 rounded-full bg-primary/10 flex items-center justify-center mx-auto mb-4 group-hover:bg-primary/20 transition-colors">
-                <span className="font-display text-xl font-bold text-primary">
+              <div className="w-12 h-12 rounded-full bg-orange-500/20 flex items-center justify-center mx-auto mb-4 group-hover:bg-orange-500/30 transition-colors border border-orange-500/40">
+                <span className="font-display text-xl font-bold text-orange-500">
                   {step.step}
                 </span>
               </div>
               
-              <h4 className="font-display text-lg font-bold mb-2">{step.title}</h4>
-              <p className="text-sm text-muted-foreground">{step.description}</p>
+              <h4 className="font-display text-lg font-bold mb-2 text-white">{step.title}</h4>
+              <p className="text-sm text-gray-300">{step.description}</p>
 
               {/* Connector Line (hidden on mobile and last item) */}
               {index < processSteps.length - 1 && (
-                <div className="hidden md:block absolute top-1/2 -right-2 w-4 h-px bg-border" />
+                <div className="hidden md:block absolute top-1/2 -right-2 w-4 h-px bg-orange-500/30" />
               )}
             </motion.div>
           ))}

@@ -23,143 +23,143 @@ export type WorkItem = VideoWork | ReelWork | PhotoWork;
 
 export const videoWorks: VideoWork[] = [
 
-  // BRAND – 3
+  // BRAND
   { 
-    title: "Brand Film 1", 
+    title: "Brand Film", 
     youtube: "https://youtu.be/X4D8QUh0P-o", 
     caption: "Brand storytelling campaign", 
     category: "brand" 
   },
   { 
-    title: "Brand Film 2", 
+    title: "Brand Film", 
     youtube: "https://youtu.be/HCyAkUS-Qlo", 
     caption: "Product visual film", 
     category: "brand" 
   },
   { 
-    title: "Brand Film 3", 
+    title: "Brand Film", 
     youtube: "https://youtu.be/DYzTbtMhQ9k", 
     caption: "Social media ad", 
     category: "brand" 
   },
 
-  // EVENTS – 6
+  // EVENTS
   { 
-    title: "Event Film 1", 
+    title: "Event Film", 
     youtube: "https://youtu.be/NGKPNWOzTuA", 
     caption: "Event highlight", 
     category: "events" 
   },
   { 
-    title: "Event Film 2", 
+    title: "Event Film", 
     youtube: "https://youtu.be/87OpGsl7GfM", 
     caption: "Concert aftermovie", 
     category: "events" 
   },
   { 
-    title: "Event Film 3", 
+    title: "Event Film", 
     youtube: "https://youtu.be/oHH8sED2-VI", 
     caption: "Concert aftermovie", 
     category: "events" 
   },
   { 
-    title: "Event Film 4", 
+    title: "Event Film", 
     youtube: "https://youtu.be/o5srYCZeP7o", 
     caption: "Concert aftermovie", 
     category: "events" 
   },
   { 
-    title: "Event Film 5", 
+    title: "Event Film", 
     youtube: "https://youtu.be/gmdXjqLjrVQ", 
     caption: "Concert aftermovie", 
     category: "events" 
   },
   { 
-    title: "Event Film 6", 
+    title: "Event Film", 
     youtube: "https://youtu.be/DYzTbtMhQ9k", 
     caption: "College fest recap", 
     category: "events" 
   },
 
-  // CINEMATIC – 5
+  // CINEMATIC
   { 
-    title: "Corporate 1", 
+    title: "Cinematic", 
     youtube: "https://youtu.be/nrU2cRAzBl8", 
     caption: "Company profile", 
     category: "cinematic" 
   },
   { 
-    title: "Corporate 2", 
+    title: "Cinematic", 
     youtube: "https://youtu.be/mv3potTyn3U", 
     caption: "Office culture", 
     category: "cinematic" 
   },
   { 
-    title: "Corporate 3", 
+    title: "Cinematic", 
     youtube: "https://youtu.be/ToRaLdxcG-Q", 
     caption: "Business story", 
     category: "cinematic" 
   },
   { 
-    title: "Corporate 4", 
+    title: "Cinematic", 
     youtube: "https://youtu.be/z95tiXcMHTw", 
     caption: "Business story", 
     category: "cinematic" 
   },
   { 
-    title: "Cinematic 5", 
+    title: "Cinematic", 
     youtube: "https://youtu.be/HCyAkUS-Qlo", 
     caption: "Product cinematic promo", 
     category: "cinematic" 
   }
 ];
 
-// Instagram Reels – 8
+// Instagram Reels
 export const reelWorks: ReelWork[] = [
   { 
-    title: "Reel 1", 
+    title: "Reel", 
     instagram: "https://www.instagram.com/reel/DTqADYBErOM/?igsh=amh5d2tuZDE4ZWtt", 
     caption: "Instagram reel", 
     category: "reels" 
   },
   { 
-    title: "Reel 2", 
+    title: "Reel", 
     instagram: "https://www.instagram.com/reel/DQmRbiNkwhk/?igsh=MW5iNjhlMjdiZGd6YQ==", 
     caption: "Trending reel", 
     category: "reels" 
   },
   { 
-    title: "Reel 3", 
+    title: "Reel", 
     instagram: "https://www.instagram.com/reel/DSKs2lVkpeO/?igsh=NnE4dXhkbzk1ODdo", 
     caption: "Trending reel", 
     category: "reels" 
   },
   { 
-    title: "Reel 4", 
+    title: "Reel", 
     instagram: "https://www.instagram.com/reel/DS98zpcD9vM/?igsh=MTAwczVsdzh1b3Nsdw==", 
     caption: "Trending reel", 
     category: "reels" 
   },
   { 
-    title: "Reel 5", 
+    title: "Reel", 
     instagram: "https://www.instagram.com/reel/DStsrJTCcAl/?igsh=aTE0eDJiaXdiZWhu", 
     caption: "Trending reel", 
     category: "reels" 
   },
   { 
-    title: "Reel 6", 
+    title: "Reel", 
     instagram: "https://www.instagram.com/reel/DS-GejLD4sN/?igsh=cHIydWxhM3o5enB2", 
     caption: "Trending reel", 
     category: "reels" 
   },
   { 
-    title: "Reel 7", 
+    title: "Reel", 
     instagram: "https://www.instagram.com/reel/DJwToVhiwIH/?igsh=ODU5cml5bDRoZXRv", 
     caption: "Trending reel", 
     category: "reels" 
   },
   { 
-    title: "Reel 8", 
+    title: "Reel", 
     instagram: "https://www.instagram.com/reel/DSC93CzCLfa/?igsh=MXBkeXBuZjhtcmltYg==", 
     caption: "Creative reel", 
     category: "reels" 
@@ -168,18 +168,18 @@ export const reelWorks: ReelWork[] = [
 
 // Photo paths
 export const photoWorks: PhotoWork[] = [
-  { title: "Portrait Session", image: "/photos/ph1.jpg", caption: "Lifestyle photography", category: "photos" },
-  { title: "Product Shoot", image: "/photos/ph4.jpg", caption: "Product photography", category: "photos" },
-  { title: "Event Coverage", image: "/photos/ph2.jpeg", caption: "Event photography", category: "photos" },
-  { title: "Brand Identity", image: "/photos/ph3.jpeg", caption: "Brand photography", category: "photos" },
-  { title: "Brand Identity", image: "/photos/ph5.jpeg", caption: "Brand photography", category: "photos" },
-  { title: "Brand Identity", image: "/photos/ph6.jpeg", caption: "Brand photography", category: "photos" },
-  { title: "Brand Identity", image: "/photos/ph7.jpeg", caption: "Brand photography", category: "photos" },
-  { title: "Brand Identity", image: "/photos/ph8.jpeg", caption: "Brand photography", category: "photos" },
-  { title: "Brand Identity", image: "/photos/ph9.jpeg", caption: "Brand photography", category: "photos" },
-  { title: "Brand Identity", image: "/photos/ph10.jpeg", caption: "Brand photography", category: "photos" },
-  { title: "Brand Identity", image: "/photos/ph11.jpg", caption: "Brand photography", category: "photos" },
-  { title: "Creative Portrait", image: "/photos/ph12.jpeg", caption: "Creative photography", category: "photos" }
+  { title: "Photography", image: "/photos/ph1.jpg", caption: "Lifestyle photography", category: "photos" },
+  { title: "Photography", image: "/photos/ph4.jpg", caption: "Product photography", category: "photos" },
+  { title: "Photography", image: "/photos/ph2.jpeg", caption: "Event photography", category: "photos" },
+  { title: "Photography", image: "/photos/ph3.jpeg", caption: "Brand photography", category: "photos" },
+  { title: "Photography", image: "/photos/ph5.jpeg", caption: "Brand photography", category: "photos" },
+  { title: "Photography", image: "/photos/ph6.jpeg", caption: "Brand photography", category: "photos" },
+  { title: "Photography", image: "/photos/ph7.jpeg", caption: "Brand photography", category: "photos" },
+  { title: "Photography", image: "/photos/ph8.jpeg", caption: "Brand photography", category: "photos" },
+  { title: "Photography", image: "/photos/ph9.jpeg", caption: "Brand photography", category: "photos" },
+  { title: "Photography", image: "/photos/ph10.jpeg", caption: "Brand photography", category: "photos" },
+  { title: "Photography", image: "/photos/ph11.jpg", caption: "Brand photography", category: "photos" },
+  { title: "Photography", image: "/photos/ph12.jpeg", caption: "Creative photography", category: "photos" }
 ];
 
 export const services = [

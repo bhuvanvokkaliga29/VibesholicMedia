@@ -27,10 +27,10 @@ export function ServicesSection() {
           <p className="mb-3 text-xs font-bold uppercase tracking-[0.32em] text-orange-500">
             Services
           </p>
-          <h2 className="text-2xl font-bold tracking-tight text-white sm:text-3xl md:text-4xl">
+          <h2 className="text-3xl font-bold tracking-tight text-white sm:text-4xl md:text-5xl">
             Production and content support tailored for modern brands
           </h2>
-          <p className="mx-auto mt-4 max-w-2xl text-xs leading-6 text-gray-300 sm:text-sm">
+          <p className="mx-auto mt-4 max-w-2xl text-sm leading-6 text-gray-300 sm:text-base">
             From shoot planning to delivery, Vibesholic Media helps shape consistent visual
             output across video, photography, reels, events, and social media.
           </p>
@@ -59,8 +59,8 @@ export function ServicesSection() {
                 </div>
 
                 <div className="relative z-10 mt-6">
-                  <h3 className="text-lg font-bold text-white">{service.title}</h3>
-                  <p className="mt-3 text-xs leading-6 text-gray-300">{service.description}</p>
+                  <h3 className="text-xl font-bold text-white">{service.title}</h3>
+                  <p className="mt-3 text-sm leading-6 text-gray-300">{service.description}</p>
                 </div>
 
                 <div className="relative z-10 mt-6 border-t border-orange-500/20 pt-5">

@@ -16,7 +16,7 @@ export function Footer() {
             initial={{ opacity: 0 }}
             whileInView={{ opacity: 1 }}
             viewport={{ once: true }}
-            className="font-display text-lg font-bold\"
+            className="font-display text-xl font-bold"
           >
             <span className="text-orange-500">Vibesholic</span>
             <span className="text-white">Media</span>

@@ -56,7 +56,7 @@ export function Hero() {
               initial={{ opacity: 0, y: 24 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.75, delay: 0.15 }}
-              className="mt-8 text-balance font-display text-3xl font-bold leading-tight text-white sm:text-4xl lg:text-5xl lg:leading-[1.1]"
+              className="mt-8 text-balance font-display text-4xl font-bold leading-tight text-white sm:text-5xl lg:text-[3.8rem] lg:leading-[1.1]"
             >
               From Moments To Brands
               <span className="block pt-3 text-orange-500">We Shape Visual Identity</span>
@@ -66,7 +66,7 @@ export function Hero() {
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.75, delay: 0.28 }}
-              className="mx-auto mt-6 max-w-2xl text-xs leading-6 text-gray-300 sm:text-sm md:text-base"
+              className="mx-auto mt-6 max-w-2xl text-sm leading-7 text-gray-300 sm:text-base md:text-lg"
             >
               We transform your brand's essence into cinematic experiences that captivate, inspire, and leave lasting impressions.
             </motion.p>

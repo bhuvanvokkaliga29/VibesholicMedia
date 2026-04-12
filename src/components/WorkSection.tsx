@@ -58,10 +58,10 @@ export function WorkSection() {
           <p className="mb-3 text-xs font-bold uppercase tracking-[0.32em] text-orange-500">
             Featured Portfolio
           </p>
-          <h2 className="text-2xl font-bold tracking-tight text-white sm:text-3xl md:text-4xl">
+          <h2 className="text-3xl font-bold tracking-tight text-white sm:text-4xl md:text-5xl">
             Visual work built for attention and recall
           </h2>
-          <p className="mx-auto mt-4 max-w-2xl text-xs leading-6 text-gray-300 sm:text-sm">
+          <p className="mx-auto mt-4 max-w-2xl text-sm leading-6 text-gray-300 sm:text-base">
             Explore Vibesholic Media projects across brand films, event highlights, cinematic edits,
             reels, and photography using our live portfolio links and local visuals.
           </p>

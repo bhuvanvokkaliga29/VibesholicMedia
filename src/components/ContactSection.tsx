@@ -17,10 +17,10 @@ export function ContactSection() {
           viewport={{ once: true }}
           className="text-center mb-16"
         >
-          <h2 className="font-display text-3xl md:text-4xl font-bold mb-4 text-white">
+          <h2 className="font-display text-4xl md:text-6xl font-bold mb-4 text-white">
             Let's <span className="text-orange-500">Connect</span>
           </h2>
-          <p className="text-gray-300 text-base max-w-xl mx-auto">
+          <p className="text-gray-300 text-lg max-w-xl mx-auto">
             Ready to create something amazing? Reach out and let's bring your vision to life.
           </p>
         </motion.div>
@@ -46,7 +46,7 @@ export function ContactSection() {
               WhatsApp
               <ArrowUpRight size={16} className="opacity-0 group-hover:opacity-100 transition-opacity" />
             </h3>
-            <p className="text-gray-300 text-xs">Chat with us instantly</p>
+            <p className="text-gray-300 text-sm">Chat with us instantly</p>
           </motion.a>
 
           {/* Email */}
@@ -66,7 +66,7 @@ export function ContactSection() {
               Email
               <ArrowUpRight size={16} className="opacity-0 group-hover:opacity-100 transition-opacity" />
             </h3>
-            <p className="text-gray-300 text-xs break-all">{contactInfo.email}</p>
+            <p className="text-gray-300 text-sm break-all">{contactInfo.email}</p>
           </motion.a>
 
           {/* Instagram */}
@@ -88,7 +88,7 @@ export function ContactSection() {
               Instagram
               <ArrowUpRight size={16} className="opacity-0 group-hover:opacity-100 transition-opacity" />
             </h3>
-            <p className="text-gray-300 text-xs">@vibes.holic</p>
+            <p className="text-gray-300 text-sm">@vibes.holic</p>
           </motion.a>
         </div>
 

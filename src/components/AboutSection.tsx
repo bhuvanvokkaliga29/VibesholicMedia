@@ -18,7 +18,7 @@ export function AboutSection() {
           viewport={{ once: true }}
           className="text-center mb-20"
         >
-          <h2 className="font-display text-3xl md:text-4xl font-bold mb-4 text-white">
+          <h2 className="font-display text-4xl md:text-6xl font-bold mb-4 text-white">
             About <span className="text-orange-500">Us</span>
           </h2>
         </motion.div>
@@ -32,7 +32,7 @@ export function AboutSection() {
             viewport={{ once: true }}
             className="space-y-6"
           >
-            <h3 className="font-display text-2xl md:text-3xl font-bold leading-tight text-white">
+            <h3 className="font-display text-3xl md:text-4xl font-bold leading-tight text-white">
               We are <span className="text-orange-500">Vibesholic Media</span> — 
               where creativity meets strategy
             </h3>
@@ -59,7 +59,7 @@ export function AboutSection() {
               {/* Decorative Background */}
               <div className="absolute top-0 right-0 w-64 h-64 bg-orange-500/10 blur-[100px] rounded-full" />
               
-              <h4 className="font-display text-lg font-bold mb-8 relative z-10 text-white">What We Manage</h4>
+              <h4 className="font-display text-2xl font-bold mb-8 relative z-10 text-white">What We Manage</h4>
               
               <ul className="space-y-4 relative z-10">
                 {[
@@ -94,7 +94,7 @@ export function AboutSection() {
           viewport={{ once: true }}
           className="text-center mb-12"
         >
-          <h3 className="font-display text-2xl md:text-3xl font-bold mb-4 text-white">
+          <h3 className="font-display text-3xl md:text-4xl font-bold mb-4 text-white">
             Our <span className="text-orange-500">Process</span>
           </h3>
           <p className="text-gray-300 max-w-xl mx-auto">

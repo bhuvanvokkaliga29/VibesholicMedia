@@ -25,7 +25,7 @@ const categories: { key: Category; label: string }[] = [
 ];
 
 export function WorkSection() {
-  const [activeCategory, setActiveCategory] = useState<Category>('brand');
+  const [activeCategory, setActiveCategory] = useState<Category>('events');
   const [modalVideo, setModalVideo] = useState<VideoWork | null>(null);
   const [modalReel, setModalReel] = useState<ReelWork | null>(null);
   const [modalPhoto, setModalPhoto] = useState<PhotoWork | null>(null);

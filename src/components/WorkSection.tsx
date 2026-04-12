@@ -17,8 +17,8 @@ import {
 type Category = 'brand' | 'events' | 'cinematic' | 'reels' | 'photos';
 
 const categories: { key: Category; label: string }[] = [
-  { key: 'brand', label: 'Brand' },
   { key: 'events', label: 'Events' },
+  { key: 'brand', label: 'Brand' },
   { key: 'cinematic', label: 'Cinematic' },
   { key: 'reels', label: 'Reels' },
   { key: 'photos', label: 'Photos' },

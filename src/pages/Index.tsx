@@ -1,6 +1,7 @@
 import { Navbar } from "@/components/Navbar";
 import { Hero } from "@/components/Hero";
 import { WorkSection } from "@/components/WorkSection";
+import { ClientLogosSection } from "@/components/ClientLogosSection";
 import { ServicesSection } from "@/components/ServicesSection";
 import { AboutSection } from "@/components/AboutSection";
 import { ContactSection } from "@/components/ContactSection";
@@ -12,6 +13,7 @@ const Index = () => {
       <Navbar />
       <Hero />
       <WorkSection />
+      <ClientLogosSection />
       <ServicesSection />
       <AboutSection />
       <ContactSection />
